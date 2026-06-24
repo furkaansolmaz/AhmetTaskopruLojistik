@@ -24,7 +24,7 @@ npm run preview
 | Build output | `dist` |
 | Deploy command | *(boş bırakın — önemli)* |
 
-`npx wrangler deploy` kullanacaksanız repodaki `wrangler.toml` dosyası hazır. SPA yönlendirmesi `public/_redirects` ile ayarlıdır.
+`wrangler.toml` içinde SPA yönlendirmesi ayarlıdır (`not_found_handling = "single-page-application"`). `_redirects` dosyası Workers ile çakışır, kullanmayın.
 
 ## Vercel
 
